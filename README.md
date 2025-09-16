@@ -1,0 +1,2 @@
+# clintonkisia-timetable
+timetable assignment
