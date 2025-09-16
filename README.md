@@ -1,2 +1,336 @@
-# clintonkisia-timetable
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> MASTER TIMETABLE 2024/2025</title>
+    <link rel="stylesheet" href="sytles.css"/>
+</head>
+<body>
+    <div class="container">
+    <main>
+         <h1>MASTER TIMETABLE FOR 2024/2025 ACADEMIC YEAR</h1>
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Day/Time</th>
+                        <th scope="col"class="time-header">8.00-810</th>
+                        <th scope="col"class="form tutor-header"></th>
+                        <th scope="col"class="time-header">8:10-8:55</th>
+                        <th scope="col" class="time-header">9:00-9:45</th>
+                        <th scope="col"class="time-header">9:45-10:15</th>
+                        <th scope="col"class="class-header">10:15-11:00</th> 
+                        <th scope="col"class="time-header">11:05-11:50</th>
+                        <th scope="col"class="time-header">11:55-12:40</th>
+                        <th scope="col"class="time-header">12:40-1:30</th>
+                        <th scope="col"class="time-header">1:30-2:15</th>
+                        <th scope="col"class="time-header">2:20-3:05</th>
+                        <th scope="col"class="time-header">3:10-3:55</th>
+                        <th scope="col"class="time-header">3:55-4:00</th>
+                    </tr>
+                 </thead>
+                 <tbody>
+                    <!--MONDAY-->
+                    <tr>
+                        <td rowspan="5" class="day-header" scope="rowgroup">MON</td>
+                        <td rowspan="25" class="form-tutors-time">FORM TUTORS TIME</td>
+                        <td class="year-label" scope="row">Yr.7</th>
+                        <td rowspan="5" class="devotion-cell">Devotion</td>
+                        <td class="subject-cell">ICT 2</td>
+                        <td rowspan="5"class="subject-cell">MATH 11</td>
+                        <td class="subject-cell">ENG 17</td>
+                        <td class="subject-cell">P.E 13</td>
+                        <td rowspan="5"class="lunch-cell">LUNCH</td>
+                        <td class="subject-cell">GEO 15</td>
+                        <td class="subject-cell">SCIENCE 9</td>
+                        <td class="subject-cell">MUSIC 8</td>
+                        <td rowspan="25"class="form-tutors-time">FORM TUTORS TIME</td>  
+                 </tr>
+                 <tr> 
+                    <td class="year-label"scope="row">Yr.8</td>
+                    <td class="subject-cell">MATH 11</td>
+                    <td class="subject-cell">SCIENCE 9</td>
+                    <td class="subject-cell">ART 18</td>
+                    <td class="subject-cell">P.E 13</td>
+                    <td class="subject-cell">ENG 17</td>
+                    <td class="subject-cell">LS 14</td>
+                    <td class="subject-cell">LS 14</td>
+                </tr>
+                 <tr>
+                    <td class="year-label"scope="row">Yr.9</td>
+                    <td class="subject-cell">ENG 17</td>
+                    <td class="subject-cell">HIST 10</td>
+                     <td class="subject-cell">SCIENCE 9</td>
+                     <td class="subject-cell">SWA 13/FRE 5/CHI 16</td>
+                     <td class="subject-cell">BUS 11</td>
+                     <td class="subject-cell">MATH 4</td>
+                     <td class="subject-cell">P.E 13</td>
+                 </tr>
+                 <tr>
+                    <td class="year-label" scope="row">Yr.10</td> 
+                    <td class="subject-cell">ENG 7</td>
+                    <td class="subject-cell">LS 14</td>
+                    <td class="subject-cell">LS 14</td>
+                    <td class="subject-cell">MATH 4</td>
+                    <td class="subject-cell">BIO 19</td>
+                    <td class="subject-cell">GEO</t15d>
+                    <td class="subject-cell">HIST 14</td>
+                </tr>
+                <tr>
+                    <td class="year-label" scope="row">Yr.11</td>
+                    <td class="subject-cell">GEO 15/FRE 5</td>
+                    <td class="subject-cell"> BI0 3</td>
+                    <td class="subject-cell">FRE/ICT 12</td>
+                    <td class="subject-cell">ENG 7</td>
+                    <td class="subject-cell">PHY 16</td>
+                    <td class="subject-cell">SWA 13</td>
+                    <td class="subject-cell">MATH 4</td>
+                </tr>
+                <!--TUESDAY-->
+                <tr>
+                    <td rowspan="5" class="day-header"scope="rowgroup">TUE</td>
+                    <td class="year-label" scope="row">Yr.7</td>
+                    <td class="subject-cell"> SCI 9</td>
+                    <td class="subject-cell">LIB</td>
+                    <td rowspan="5"class="break-cell">BREAK</td>
+                    <td class="subject-cell">MATH 11</td>
+                    <td class="subject-cell">ART 18</td>
+                    <td class="subject-cell">P.E 13</td>
+                    <td rowspan="5"class="lunch-cell">LUNCH</td>
+                    <td class="subject-cell">HIST 1</td>
+                    <td rowspan="5"class="activity-cell">GENDER MEETING/DEBATE</td>
+                </tr>   
+                <tr>
+                    <td class="year-label" scope="row">Yr.8</td>
+                    <td class="subject-cell">MATH 11</td>
+                    <td class="subject-cell">SCI 9</td>
+                    <td class="subject-cell">ENG 17</td>
+                    <td class="subject-cell">P.E 13</td>
+                    <td class="subject-cell">HIST 1</td>
+                    <td class="subject-cell">ICT 2</td> 
+                </tr>
+                <tr>
+                    <td class="year-label" scope="row">Yr.9</td>
+                    <td class="subject-cell">ENG 17</td>
+                    <td class="subject-cell">SWA 13/FRE 5/CHI 6</td>
+                    <td class="subject-cell">LS 14</td>
+                    <td class="subject-cell">LS 14</td>
+                    <td class="subject-cell">MATH 4</td>
+                    <td class="subject-cell">P.E 13</td>
+                    <td class="subject-cell">SCIENCE 9</td>
+                </tr>
+                <tr>
+                    <td class="year-label" scope="row">Yr.10</td>
+                    <td class="subject-cell">MATH 4</td>
+                    <td class="subject-cell">ENG 7</td>
+                    <td class="subject-cell">HIST 10</td>
+                    <td class="subject-cell">CHEM 19</td>
+                    <td class="subject-cell">PHY 9</td>
+                    <td class="subject-cell">BUS 15/CHI 6/FRE 5</td>
+                    <td class="subject-cell">BUS 15/CHI 6/FRE 5</td>
+                </tr>
+                <tr>
+                    <td class="year-label" scope="row">Yr.11</td>
+                    <td class="subject-cell">ENG 7</td>
+                    <td class="subject-cell">MATH 4</td>
+                    <td class="subject-cell">PHY 16</td>
+                    <td class="subject-cell">GEO 15/FRE 5</td>
+                    <td class="subject-cell">HIST 10</td>
+                    <td class="subject-cell">BUS 4</td>
+                    <td class="subject-cell">BUS 4</td>
+                </tr>
+                <!--WEDNESDAY-->
+                <tr>
+                    <td rowspan="5" class="day-header" scope="rowgroup">WED</td>
+                    <td class="year-label" scope="row">Yr.7</td>
+                    <td class="subject-cell">SCIENCE 9</td>
+                    <td class="subject-cell">MATH 11</td>
+                    <td rowspan="5"class="break-cell">BREAK</td>
+                    <td class="subject-cell">GEO 15</td>
+                    <td class="subject-cell">ENG 17</td>
+                    <td class="subject-cell">P.E 13</td>
+                    <td rowspan="5"class="lunch-cell">LUNCH</td>
+                    <td class="subject-cell">HIST 1</td>
+                    <td class="subject-cell">ART 18</td>
+                    <td rowspan="5"class="activity-cell">CLUBS</td>
+                </tr>
+                <tr>
+                    <td class="year-label" scope="row">Yr.8</td>
+                    <td class="subject-cell">MATH 11</td>
+                    <td class="subject-cell">ENG 17</td>
+                    <td class="subject-cell">HIST 1</td>
+                    <td class="subject-cell">ART 18</td>
+                    <td class="subject-cell">P.E 13</td>
+                    <td class="subject-cell">SCIENCE 9</td>
+                    <td class="subject-cell">MUSIC 8</td>
+                </tr>
+                <tr>
+                    <td class="year-label" scope="row">Yr.9</td>
+                    <td class="subject-cell">ENG 17</td>
+                    <td class="subject-cell">SCIENCE 9</td>
+                    <td class="subject-cell">ICT 2</td>
+                    <td class="subject-cell">ICT 2</td>
+                    <td class="subject-cell">GEO 15</td>
+                    <td class="subject-cell">MATH 4</td>
+                    <td class="subject-cell">HIST 10</td>
+                </tr>
+                <tr>
+                    <td class="year-label" scope="row">Yr.10</td>
+                    <td class="subject-cell">ICT 2</td>
+                    <td class="subject-cell">ICT 2</td>
+                    <td class="subject-cell">MATH 4</td>
+                    <td class="subject-cell">PHY 9</td>
+                    <td class="subject-cell">ENG 7</td>
+                    <td class="subject-cell">BIO 19</td>
+                    <td class="subject-cell">GEO 15</td>
+                </tr>
+                <tr>
+                    <td class="year-label" scope="row">Yr.11</td>
+                    <td class="subject-cell">BUS 4</td>
+                    <td class="subject-cell">ENG 7</td>
+                    <td class="subject-cell">CHEM 3</td>
+                    <td class="subject-cell">GEO 15</td>
+                    <td class="subject-cell">MATH 4</td>
+                    <td class="subject-cell">ICT 12</td>
+                    <td class="subject-cell">ICT 12</td>
+                </tr>
+                <!--THURSDAY-->
+                <tr>
+                    <td rowspan="5" class="day-header" scope="rowgroup">THU</td>
+                    <td class="year-label   " scope="row">Yr.7</td>
+                    <td class="subject-cell">MATH 11</td>
+                    <td class="subject-cell">SCIENCE 9</td>
+                    <td rowspan="5"class="break-cell">BREAK</td>
+                    <td class="subject-cell">HIST 1</td>
+                    <td class="subject-cell">ENG 17</td>
+                    <td class="subject-cell">ICT 2</td>
+                    <td rowspan="5"class="lunch-cell">LUNCH</td>
+                    <td class="subject-cell">LS 14</td>
+                    <td class="subject-cell">LS 14</td>
+                    <td rowspan="5"class="activity-cell">MIND LUCTURE</td>
+                </tr>
+                <tr>
+                    <td class="year-label" scope="row">Yr.8</td>
+                    <td class="subject-cell">ENG 17</td>
+                    <td class="subject-cell">LIB</td>
+                    <td class="subject-cell">MATH 11</td>
+                    <td class="subject-cell">GEO 15</td>
+                    <td class="subject-cell">MUSIC 9</td>
+                    <td class="subject-cell">SCIENCE 9</td>
+                    <td class="subject-cell">SCIENCE 9</td>
+                </tr>
+                <tr>
+                    <td class="year-label" scope="row">Yr.9</td>
+                    <td class="subject-cell">ENG 17</td>
+                    <td class="subject-cell">MATH 4</td>
+                    <td class="subject-cell">HIST 10</td>
+                    <td class="subject-cell">P.E 13</td>
+                    <td class="subject-cell">GEO 15</td>
+                    <td class="subject-cell">BUS 11</td>
+                    </tr>
+                <tr>
+                    <td class="year-label   " scope="row">Yr.10</td>
+                    <td class="subject-cell">MATH 4</td>
+                    <td class="subject-cell">CHEM 19</td>
+                    <td class="subject-cell">ENG 7</td>
+                    <td class="subject-cell">PHY 9</td>
+                    <td class="subject-cell">PHY 9</td>
+                    <td class="subject-cell">MATH 4</td>
+                    <td class="subject-cell">GEO 15</td>
+                </tr>
+                <tr>
+                    <td class="year-label   " scope="row">Yr.11</td>
+                    <td class="subject-cell">ENG 7</td>
+                    <td class="subject-cell">BUS 4</td>
+                    <td class="subject-cell">CHEM 3</td>
+                    <td class="subject-cell">CHEM 3</td>
+                    <td class="subject-cell">PHY 16</td>
+                    <td class="subject-cell">SWA 13</td>
+                    <td class="subject-cell">SWA 13</td>
+                </tr>
+                <!--FRIDAY-->
+                <tr>
+                    <td rowspan="5" class="day-header" scope="rowgroup">FRI</td>
+                    <td class="year-label" scope="row">Yr.7</td>
+                    <td class="subject-cell">MATH 11</td>
+                    <td class="subject-cell">ICT 2</td>
+                    <td rowspan="5"class="break-cell">BREAK</td>
+                    <td class="subject-cell">ENG 17</td>
+                    <td class="subject-cell">GEO 15</td>
+                    <td class="subject-cell">P.E 13</td>
+                    <td rowspan="5"class="lunch-cell">LUNCH</td>
+                    <td class="subject-cell">SCIENCE 9</td>
+                    <td class="subject-cell">MUSIC 8</td>
+                    <td rowspan="5"class="activity-cell">GAMES</td>
+                </tr>
+                <tr>
+                    <td class="year-label" scope="row">Yr.8</td>
+                    <td class="subject-cell">ENG 17</td>
+                    <td class="subject-cell">GEO 15</td>
+                    <td class="subject-cell">MATH 11</td>
+                    <td class="subject-cell">HIST 1</td>
+                    <td class="subject-cell">P.E 13</td>
+                    <td class="subject-cell">ICT 2</td>
+                    <td class="subject-cell">ICT 2</td>
+                </tr>
+                <tr>
+                    <td class="year-label" scope="row">Yr.9</td>
+                    <td class="subject-cell">GEO 15</td>
+                    <td class="subject-cell">MATH 4</td>
+                    <td class="subject-cell">ICT 2</td>
+                    <td class="subject-cell">ENG 17</td>
+                    <td class="subject-cell">SCIENCE 9</td>
+                    <td class="subject-cell">BUS 11</td>
+                    <td class="subject-cell">SWA 13/FRE 5/CHI 6</td>
+                </tr>
+                <tr>
+                    <td class="year-label" scope="row">Yr.10</td>
+                    <td class="subject-cell">ICT 2/SWA 13</td>
+                    <td class="subject-cell">HIST 10</td>
+                    <td class="subject-cell">MATH 4</td>
+                    <td class="subject-cell">CHEM 19</td>
+                    <td class="subject-cell">ENG 7</td>
+                    <td class="subject-cell">BUS 15/CHI 6/FRE 5</td>
+                    <td class="subject-cell">BIO 19</td>
+                </tr>
+                <tr>
+                    <td class="year-label" scope="row">Yr.11</td>
+                    <td class="subject-cell">BIO 3</td>
+                    <td class="subject-cell">BIO 3</td>
+                    <td class="subject-cell">ENG 7</td>
+                    <td class="subject-cell">MATH 4</td>
+                    <td class="subject-cell">MATH 4</td>
+                    <td class="subject-cell">HIST 10</td>
+                    <td class="subject-cell">HIST 10</td>
+                 </tr>
+                </tbody>
+            </table>
+              <div style="margin-top: 15px;font-size:10px;">  
+                <p><strong>KEY:</strong> <br>
+                ART - ART & DESIGN <br>
+                BIO - BIOLOGY <br>
+                BUS - BUSINESS STUDIES <br>
+                CHEM - CHEMISTRY <br>
+                CHI - CHINESE <br>
+                ENG - ENGLISH <br>
+                FRE - FRENCH <br>
+                GEO - GEOGRAPHY <br>
+                HIST - HISTORY <br>
+                ICT - INFORMATION COMMUNICATION TECHNOLOGY <br>
+                LS - LIFE SKILLS <br>
+                MATH - MATHEMATICS <br>
+                MUSIC - MUSIC <br>
+                PHY - PHYSICS <br>
+                P.E - PHYSICAL EDUCATION <br>
+                SCIENCE - COMBINED SCIENCE <br>
+                SWA - SWAHILI <br>
+                </p>
+                <strong>NOTE:
+                    1 Jackline;2 joseph;3 Pauline;4 Ken;5 Brilliant;6 Philip;7 Ann;8 Kiamya;9 Kitwana;10 Stephen;11 Amos;12 Maureen;13 Joel;14 Evans;15 Michael;16 Sarah;17 James;18 Anna;19 Tom
+                </strong> <br>
+             </main>
+                <footer>
+                    <p>&copy; 2024 School Timetable. All rights reserved.</p>
+    </body> 
+</html># clintonkisia-timetable
 timetable assignment
